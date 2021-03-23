@@ -21,19 +21,25 @@ This type of interface allows user to work on a device using a User friendly int
 
 ### some basic Linux commands
 
-* Change working directory `cd`
-* List all files and directories in current working directory`ls`
-`ls -a`
-* Print path to current working directory`pwd`
-* Making New directory `mkdir`
-* Copying a file`cp`
-* Moving a file `mv`
-* Making a file `touch`
+* Change working directory 
+    * `cd`
+* List all files and directories in current working directory
+    * `ls`
+    * `ls -a`
+* Print path to current working directory
+    * `pwd`
+* Making New directory 
+    * `mkdir`
+* Copying a file
+    * `cp`
+* Moving a file 
+    * `mv`
+* Making a file 
+    * Ni`touch`
 
 ***
 ## Users in Linux
 _users means number of people using the Linux os in same device_
-
 **There are 3 major typs of users in Linux**
 1. Regular user
 1. Super user
@@ -50,3 +56,15 @@ In Linux we can access those filer or directories using their path
 
 ### Absolute Path
 ### Relative Path
+
+***
+
+### other commands
+
+## Text Editors in Linux (CLI)
+
+Linux have some text editors in its terminal. _some of them are._
+
+### Vim
+
+### nano
