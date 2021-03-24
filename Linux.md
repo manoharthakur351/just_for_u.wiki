@@ -15,7 +15,7 @@
 It allows user to perform different tasks (read, write files ,etc.) in your device by typing commands.
 
 If you are don't have a laptop or PC just relax you can use Linux command line interface in your smartphone also . All you have to do is install
-[termux](https://play.google.com/store/apps/details?id=com.termux) application in your smartphone this will open a terminal where you can easily use [Linux commands](https://github.com/manoharthakur351/just_for_u/wiki/Linux/_edit#some-basic-linux-commands)
+[termux](https://play.google.com/store/apps/details?id=com.termux) application in your smartphone this will open a terminal where you can easily use [Linux commands](https://github.com/manoharthakur351/just_for_u/wiki/Linux#some-basic-linux-commands)
 
 
 ### Graphical User Interface
