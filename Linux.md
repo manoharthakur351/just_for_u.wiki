@@ -39,12 +39,20 @@ This type of interface allows user to work on a device using a User friendly int
 * Moving a file 
     * `mv`
 * Making a file 
-    * Ni`touch`
+    * `touch`
+* To view content inside a file
+    * `cat <name or Path of file>`
+    * `less <name or Path of file>`
+* To remove a file.
+    * `rm <name or path of file>`
+* To delete a directory.
+    * `rmdir <name or path of directory>` (to delete a empty dir.)
+    * `rm -rf <name or path of directory>` (to force delete all files and folders in it)
 
 ***
 ## Users in Linux
 _users means number of people using the Linux os in same device_
-**There are 3 major typs of users in Linux**
+**There are 3 major types of users in Linux**
 1. Regular user
 1. Super user
 1. Service user
@@ -82,4 +90,12 @@ Linux have some text editors in its terminal. _some of them are listed below._
 * To exist press `:` `q`
 * To save and exit press `:` `w` `q`
 *Make sure that you have pressed `Esc` before executing above two commands
+
 ### nano
+
+* To start **nano editor** just type
+`nano` or `nano <path or name of file>`
+
+* To save a file press `ctrl` + `s`
+
+* To exit nano editor press `ctrl` + `x`
