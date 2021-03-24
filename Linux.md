@@ -30,10 +30,12 @@ This type of interface allows user to work on a device using a User friendly int
 * List all files and directories in current working directory
     * `ls`
     * `ls -a`
+    * `ls -lart`
+    * `ls -r` (-Recursive)
 * Print path to current working directory
     * `pwd`
 * Making New directory 
-    * `mkdir`
+    * `mkdir <any name for your directory>`
 * Copying a file
     * `cp`
 * Moving a file 
