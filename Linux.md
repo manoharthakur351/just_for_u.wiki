@@ -14,6 +14,10 @@
 
 It allows user to perform different tasks (read, write files ,etc.) in your device by typing commands.
 
+If you are don't have a laptop or PC just relax you can use Linux command line interface in your smartphone also . All you have to do is install
+[termux](https://play.google.com/store/apps/details?id=com.termux) application in your smartphone this will open a terminal where you can easily use [Linux commands](https://github.com/manoharthakur351/just_for_u/wiki/Linux/_edit#some-basic-linux-commands)
+
+
 ### Graphical User Interface
 This type of interface allows user to work on a device using a User friendly interface, where we just have to click on different buttons to do different things on computer.
 
@@ -59,12 +63,23 @@ In Linux we can access those filer or directories using their path
 
 ***
 
-### other commands
+## other commands
+
+***
 
 ## Text Editors in Linux (CLI)
 
-Linux have some text editors in its terminal. _some of them are._
+Linux have some text editors in its terminal. _some of them are listed below._
+
+**We will discuss some important commands to use these editors**
+
 
 ### Vim
-
+* To start **vim editor** just type
+`vim` or `vim <path or name of file>`
+* To insert any text first of all we have to type `i`.
+* Once finished then press `Esc` to stop writing.
+* To exist press `:` `q`
+* To save and exit press `:` `w` `q`
+*Make sure that you have pressed `Esc` before executing above two commands
 ### nano
