@@ -75,6 +75,10 @@ In Linux we can access those filer or directories using their path
 
 ## other commands
 
+* `whoami`
+* `uname`
+* `id`
+
 ***
 
 ## Text Editors in Linux (CLI)
