@@ -6,5 +6,3 @@ Welcome to the just_for_u wiki!
 2. [Linux](https://github.com/manoharthakur351/just_for_u/wiki/Linux)
 3. [Python programming language](https://github.com/manoharthakur351/just_for_u/wiki/Python)
 4. [Java programming language](https://github.com/manoharthakur351/just_for_u/wiki/Java)
-
-![GitHub](https://images.app.goo.gl/vTAuf1jkhmh7zMnG7)
