@@ -14,3 +14,6 @@
 4. [Program to print an array in reversed order.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/ReverseArray.java)
 
 5. [using For-Each loop in Java.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/ForEach.java)
+
+6. [Multi dimensional arrays in Java.]
+(https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/MultidimensionalArray.java)
