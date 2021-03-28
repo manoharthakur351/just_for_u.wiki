@@ -18,3 +18,5 @@
 6. [Multi dimensional arrays in Java.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/MultidimensionalArray.java)
 
 7. [Program to print sum of 5 floating point numbers using arrays.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/SumOfFloats.java)
+
+8. [Program to check whether a integer is present in a array or not.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/FindIntInArry.java)
