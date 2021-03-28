@@ -48,3 +48,8 @@ ClassName identifier = new ClassName(parameters);
 ```
 Scanner a = new Scanner (System.in);
 ```
+
+### import statements.
+
+_**example:**_
+`import java.util.Scanner;`
