@@ -6,6 +6,8 @@ _[Java docs](https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.ja
 [Java programming language notes by](https://drive.google.com/folderview?id=1zfWsWCB5c-hk2FmqpK-_EOTJ3EubEQqH) Harry
 
 
+[Methods in java.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/Methods.java)
+
 ***
 ## Data types
 ### Primitive Data types
