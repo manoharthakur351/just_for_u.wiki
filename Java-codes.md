@@ -15,5 +15,4 @@
 
 5. [using For-Each loop in Java.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/ForEach.java)
 
-6. [Multi dimensional arrays in Java.]
-(https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/MultidimensionalArray.java)
+6. [Multi dimensional arrays in Java.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/MultidimensionalArray.java)
