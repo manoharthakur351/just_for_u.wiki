@@ -36,3 +36,15 @@ Where `int`,`short`,`long`,`byte` deals with numbers (no decimal) ; `float` and 
 That means you have to mention data type before assigning a variable.
 
 * You have to end a statement always with a `;` .
+
+## Generic coding.
+
+### Object creation.
+**_template_**
+```
+ClassName identifier = new ClassName(parameters);
+```
+**_example :_**
+```
+Scanner a = new Scanner (System.in);
+```
