@@ -8,3 +8,5 @@
 *
 ```
 2. [Program to print sum of first n natural numbers](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/SumOfFirstNEvevn.java)
+
+3. [Bitwise operations in java.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/BitwiseOperators.java)
