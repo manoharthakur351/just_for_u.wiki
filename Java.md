@@ -8,6 +8,8 @@ _[Java docs](https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.ja
 
 [Methods in java.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/Methods.java)
 
+[Java sample programs.](https://github.com/manoharthakur351/just_for_u/wiki/Java-codes)
+
 ***
 ## Data types
 ### Primitive Data types
