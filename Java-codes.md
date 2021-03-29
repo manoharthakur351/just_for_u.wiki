@@ -20,3 +20,5 @@
 7. [Program to print sum of 5 floating point numbers using arrays.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/SumOfFloats.java)
 
 8. [Program to check whether a integer is present in a array or not.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/FindIntInArry.java)
+
+9. [Creating our own Java custom class.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/CustomClass.java)
