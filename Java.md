@@ -39,6 +39,7 @@ That means you have to mention data type before assigning a variable.
 
 * You have to end a statement always with a `;` .
 
+* [`Switch` `case`](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/SwitchCase.java)
 ## Generic coding.
 
 ### Object creation.
