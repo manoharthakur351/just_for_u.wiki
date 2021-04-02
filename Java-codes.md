@@ -7,6 +7,9 @@
 * *
 *
 ```
+
+
+
 2. [Program to print sum of first n natural numbers](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/SumOfFirstNEvevn.java)
 
 3. [Bitwise operations in java.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/BitwiseOperators.java)
@@ -22,3 +25,5 @@
 8. [Program to check whether a integer is present in a array or not.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/FindIntInArry.java)
 
 9. [Creating our own Java custom class.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/CustomClass.java)
+
+1. [Switch / Case Statement.](https://github.com/manoharthakur351/just_for_u/blob/main/Java/Basics/SwitchCase.java)
